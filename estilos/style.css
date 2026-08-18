@@ -1,0 +1,67 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: bisque;
+    align-items: center;
+    align-content: center;
+}
+
+h1{
+    text-align: center;
+    color: red;
+    font-size: 500;
+    
+}
+h2{
+    color: yellow;
+    padding: 1rem;
+}
+h3{
+    color: green;
+    padding: 1rem;
+}
+.lista{
+    padding: 1rem;
+    color: black;
+    width: fit-content;
+    margin: 0 auto;
+   
+}
+
+p{
+    background-color: aliceblue;
+    color: orange;
+}
+.texto{
+    text-align: center;
+    align-content: center;
+    padding: 1rem
+    ;
+}
+
+img{
+    width: 20rem;
+    height: 20rem;
+    align-content: center;
+}
+table{
+    text-align: center;
+    align-content: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+.arriba{
+    background-color: red;
+}
+.medio{
+    background-color: yellow;
+}
+.abajo{
+    background-color: green;
+}
